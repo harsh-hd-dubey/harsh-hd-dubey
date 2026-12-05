@@ -1,117 +1,194 @@
-# `> Hey There!, I am Harsh Dubey 👋`
+\<!-- PROFILE HEADER -->
 
-`「 Aspiring Data Analyst | Transforming Data into Insights, Reports, and Business Intelligence 」`
+\<div align="center">
 
-[GitHub](https://github.com/harsh-hd-dubey) | [LinkedIn](https://www.linkedin.com/in/harsh-dubey-982614232) | [Collaboration](mailto\:harshdubey9302@gmail.com)
+# 👋 Hey, I'm Harsh Dubey
 
----
+### Aspiring Data Analyst | Business Intelligence Enthusiast
 
-# 📊 Technologies, Projects, and Domains
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=Turning+Raw+Data+into+Insights;Excel+%7C+SQL+%7C+Power+BI;Data+Analytics+%7C+Business+Intelligence;Always+Learning+and+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=23\&pause=1000\&color=00BFFF\&center=true\&vCenter=true\&width=600\&lines=Turning+Raw+Data+into+Insights;Excel+%7C+SQL+%7C+Power+BI;Data+Analytics+%7C+Business+Intelligence;Always+Learning+and+Building)!" alt="Typing SVG" />
 
-### 🛠 Technologies
+\<br/>
 
-| Category        | Technologies                       |
-| :-------------- | :--------------------------------- |
-| Data Analysis   | Microsoft Excel                    |
-| Database        | SQL, MySQL                         |
-| Visualization   | Power BI                           |
-| Programming     | Python                             |
-| Version Control | Git, GitHub                        |
-| Data Processing | Data Cleaning, Data Transformation |
 
-**Technical Toolkit**
+\
 
-\<p align="left"> \<img src="[https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=flat-square\&logo=microsoftexcel\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square\&logo=powerbi\&logoColor=black)"/> \<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)"/> \</p>
+
+\<img src="[https://komarev.com/ghpvc/?username=harsh-hd-dubey&label=PROFILE+VIEWS&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=harsh-hd-dubey\&label=PROFILE+VIEWS\&color=0e75b6\&style=flat)" alt="Profile views" />
+
+\</div>
 
 ---
 
-### 🧪 Projects
+## 🚀 About Me
 
-**01. Swiggy Sales Analytics & Business Intelligence Dashboard**
+Hello! I'm **Harsh Dubey**, an aspiring Data Analyst passionate about exploring data, discovering patterns, and transforming complex datasets into meaningful business insights.
 
-`Microsoft Excel` `Data Analytics` `Business Intelligence`
+I enjoy building interactive dashboards, performing data analysis, and solving real-world business problems using analytical tools.
 
-Analyzing sales performance, customer purchasing behaviour, restaurant performance, food preferences, and regional revenue.
-
-- Sales and revenue analysis
-- Customer and order analysis
-- Restaurant performance
-- Food category analysis
-- Regional sales performance
-- Interactive KPI dashboard
-
-[→ Explore Swiggy Analytics Project](https://github.com/harsh-hd-dubey/Swiggy-Sales-Analytics-Business-Intelligence-Dashboard)
+- 🔍 Interested in Data Analytics & Business Intelligence.
+- 📊 Experienced in creating Excel-based analytical dashboards.
+- 💻 Working with SQL for data querying and analysis.
+- 📈 Exploring Power BI for interactive data visualization.
+- 🌱 Continuously learning new technologies and analytical techniques.
+- 🎯 Aspiring to become a skilled Data Analyst.
 
 ---
 
-**02. Bank of India Transaction Analytics & Business Intelligence Dashboard**
+## 💻 Tech Stack & Skills
 
-`Microsoft Excel` `Data Cleaning` `Data Visualization`
+\<div align="center">
 
-Analyzing banking transactions, customer behaviour, and branch performance to generate meaningful business insights.
+### Data Analytics & Visualization
 
-- Branch-wise transaction analysis
-- Credit vs. Debit analysis
-- Transaction mode analysis
-- Account type analysis
-- Time-based transaction analysis
-- Interactive KPI visualizations
+\<img src="[https://skillicons.dev/icons?i=excel,mysql,python](https://skillicons.dev/icons?i=excel,mysql,python)" alt="Technical skills" />
 
-[→ Explore Bank of India Project](https://github.com/harsh-hd-dubey/Bank-of-India-Transaction-Analytics-Business-Intelligence)
+\<br/>\<br/>
 
----
+\<img src="[https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" />
+\<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" />
 
-### 🧠 Data Analytics Domains
+### Development & Tools
 
-| Domain                   | Focus Areas                          |
-| :----------------------- | :----------------------------------- |
-| 📊 Data Analytics        | Data Exploration, Data Cleaning, EDA |
-| 📈 Business Intelligence | KPI Analysis, Business Reporting     |
-| 💰 Sales Analytics       | Revenue, Sales Trends, Performance   |
-| 🏦 Banking Analytics     | Transactions, Customer Behaviour     |
-| 📉 Data Visualization    | Charts, Dashboards, Reports          |
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" alt="Development tools" />
 
----
+\</div>
 
-### 📊 Vital Statistics
+**Core Skills:**
 
-\<p align="center"> \<img width="48%" src="[https://github-readme-stats.vercel.app/api?username=harsh-hd-dubey&show_icons=true&theme=transparent&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=8B949E](https://github-readme-stats.vercel.app/api?username=harsh-hd-dubey\&show_icons=true\&theme=transparent\&hide_border=true\&title_color=58A6FF\&icon_color=58A6FF\&text_color=8B949E)" /> \<img width="48%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=harsh-hd-dubey&layout=compact&theme=transparent&hide_border=true&title_color=58A6FF&text_color=8B949E](https://github-readme-stats.vercel.app/api/top-langs/?username=harsh-hd-dubey\&layout=compact\&theme=transparent\&hide_border=true\&title_color=58A6FF\&text_color=8B949E)" /> \</p>
-
-\<p align="center"> \<img width="85%" src="[https://streak-stats.demolab.com?user=harsh-hd-dubey&theme=transparent&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF](https://streak-stats.demolab.com?user=harsh-hd-dubey\&theme=transparent\&hide_border=true\&ring=58A6FF\&fire=58A6FF\&currStreakLabel=58A6FF)" /> \</p>
+- Data Cleaning & Transformation
+- Exploratory Data Analysis
+- Data Visualization
+- Dashboard Development
+- Business Intelligence
+- KPI Analysis
+- Data Reporting
 
 ---
 
-## 🤝 Collaboration
+## 📂 Featured Projects
 
-I'm interested in collaborating on:
+\<div align="center">
 
-- Data Analytics Projects
-- Business Intelligence Dashboards
-- Excel-Based Automation and Reporting
-- SQL Data Analysis Projects
-- Power BI Visualization Projects
-- Real-world Business Data Problems
+### 📊 01. Swiggy Sales Analytics & Business Intelligence Dashboard
 
-I'm always open to learning, sharing ideas, and working with people who are passionate about data and technology.
+\<a href="[https://github.com/harsh-hd-dubey/Swiggy-Sales-Analytics-Business-Intelligence-Dashboard](https://github.com/harsh-hd-dubey/Swiggy-Sales-Analytics-Business-Intelligence-Dashboard)"> \<img src="[https://img.shields.io/badge/VIEW_PROJECT-FF6B00?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW_PROJECT-FF6B00?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+
+\</div>
+
+**Project Overview**
+
+An individual data analytics project focused on analyzing Swiggy's sales performance, customer purchasing behaviour, restaurant performance, food preferences, and regional revenue.
+
+**Key Features:**
+
+- Sales and revenue performance analysis.
+- Customer order behaviour analysis.
+- Restaurant performance evaluation.
+- Vegetarian vs. Non-Vegetarian analysis.
+- State-wise and city-wise sales insights.
+- Monthly and weekly sales trends.
+- Interactive KPI-based dashboard.
+
+**Technology:** Microsoft Excel | Data Analytics | Data Visualization
+
+**Repository:**
+[https://github.com/harsh-hd-dubey/Swiggy-Sales-Analytics-Business-Intelligence-Dashboard](https://github.com/harsh-hd-dubey/Swiggy-Sales-Analytics-Business-Intelligence-Dashboard)
 
 ---
 
-## 📫 Contact
+\<div align="center">
 
-**Harsh Dubey**
+### 🏦 02. Bank of India Transaction Analytics & Business Intelligence Dashboard
 
-- GitHub: [harsh-hd-dubey](https://github.com/harsh-hd-dubey)
-- LinkedIn: [harsh-dubey](https://www.linkedin.com/in/harsh-dubey-982614232)
-- Email: [harshdubey9302@gmail.com](mailto\:harshdubey9302@gmail.com)
+\<a href="[https://github.com/harsh-hd-dubey/Bank-of-India-Transaction-Analytics-Business-Intelligence](https://github.com/harsh-hd-dubey/Bank-of-India-Transaction-Analytics-Business-Intelligence)"> \<img src="[https://img.shields.io/badge/VIEW_PROJECT-0072CE?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW_PROJECT-0072CE?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+
+\</div>
+
+**Project Overview**
+
+A banking analytics project designed to analyze financial transactions, customer behaviour, and branch-wise performance to generate meaningful business insights.
+
+**Key Features:**
+
+- Branch-wise transaction analysis.
+- Credit vs. Debit transaction analysis.
+- Transaction mode analysis.
+- Account type analysis.
+- Time-based transaction analysis.
+- KPI cards and data visualization.
+- Banking performance insights.
+
+**Technology:** Microsoft Excel | Data Cleaning | Data Visualization
+
+**Repository:**
+[https://github.com/harsh-hd-dubey/Bank-of-India-Transaction-Analytics-Business-Intelligence](https://github.com/harsh-hd-dubey/Bank-of-India-Transaction-Analytics-Business-Intelligence)
 
 ---
 
-`⚡ Turning Raw Data into Meaningful Insights and Better Business Decisions.`
+## 📈 GitHub Analytics
 
-\<p align="center">
-\<i>Thanks for visiting my profile. Let's connect, collaborate, and grow together!\</i>
-\</p>
+\<div align="center">
 
-\<p align="center">
-⭐ Star my repositories if you find my work useful!
-\</p>
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=harsh-hd-dubey&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=harsh-hd-dubey\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
+
+\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=harsh-hd-dubey&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=harsh-hd-dubey\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+
+\<br/>
+
+\<img width="90%" src="[https://streak-stats.demolab.com?user=harsh-hd-dubey&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=harsh-hd-dubey\&theme=tokyonight\&hide_border=true)" />
+
+\</div>
+
+---
+
+## 🎯 2026 Learning Goals
+
+- [ ] Master Advanced SQL.
+- [ ] Improve Power BI dashboard development.
+- [ ] Learn Python for Data Analysis.
+- [ ] Develop advanced Excel skills.
+- [ ] Build real-world Business Intelligence projects.
+- [ ] Improve analytical thinking and problem-solving.
+
+---
+
+## 🤝 Let's Connect!
+
+I'm always interested in connecting with professionals, developers, recruiters, and fellow data enthusiasts.
+
+\<div align="center">
+
+\<a href="[https://github.com/harsh-hd-dubey](https://github.com/harsh-hd-dubey)">
+\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
+
+\<a href="[https://www.linkedin.com/in/harsh-dubey-982614232](https://www.linkedin.com/in/harsh-dubey-982614232)">
+\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+\</a>
+
+\<a href="mailto\:harshdubey9302\@gmail.com">
+\<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+\</a>
+
+\<br/>\<br/>
+
+📧 **Email:** [harshdubey9302@gmail.com](mailto\:harshdubey9302@gmail.com)
+
+\</div>
+
+---
+
+\<div align="center">
+
+### 💡 My Philosophy
+
+# "Turning Data into Insights, and Insights into Better Decisions."
+
+**Thanks for visiting my profile!**
+
+⭐ Explore my repositories | Connect with me | Let's grow together!
+
+\</div>
+
