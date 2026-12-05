@@ -1,111 +1,194 @@
-# Hi there, I'm Harsh Dubey 👋
+<!-- PROFILE HEADER -->
 
-### Aspiring Data Analyst | Business Intelligence Enthusiast | Excel | SQL | Power BI
+<div align="center">
 
-Welcome to my GitHub profile! I'm an aspiring Data Analyst passionate about transforming raw data into meaningful insights and building interactive dashboards that support data-driven decision-making.
+# 👋 Hey, I'm Harsh Dubey
 
-I enjoy working with data, exploring business trends, solving analytical problems, and developing projects that demonstrate practical applications of data analytics.
+### Aspiring Data Analyst | Business Intelligence Enthusiast
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=Turning+Raw+Data+into+Insights;Excel+%7C+SQL+%7C+Power+BI;Data+Analytics+%7C+Business+Intelligence;Always+Learning+and+Building!" alt="Typing SVG" />
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harsh-hd-dubey)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harsh-dubey-982614232)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshdubey9302@gmail.com)
+
+<img src="https://komarev.com/ghpvc/?username=harsh-hd-dubey&label=PROFILE+VIEWS&color=0e75b6&style=flat" alt="Profile views" />
+
+</div>
 
 ---
 
 ## 🚀 About Me
 
-- 👨‍💻 Aspiring Data Analyst.
-- 📊 Interested in Data Analytics and Business Intelligence.
-- 📈 Passionate about creating interactive dashboards and visualizations.
-- 💡 Enjoy analyzing datasets and discovering meaningful business insights.
-- 🌱 Continuously learning and improving my technical skills.
-- 🎯 Goal: To build a career in Data Analytics and Business Intelligence.
+Hello! I'm **Harsh Dubey**, an aspiring Data Analyst passionate about exploring data, discovering patterns, and transforming complex datasets into meaningful business insights.
+
+I enjoy building interactive dashboards, performing data analysis, and solving real-world business problems using analytical tools.
+
+- 🔍 Interested in Data Analytics & Business Intelligence.
+- 📊 Experienced in creating Excel-based analytical dashboards.
+- 💻 Working with SQL for data querying and analysis.
+- 📈 Exploring Power BI for interactive data visualization.
+- 🌱 Continuously learning new technologies and analytical techniques.
+- 🎯 Aspiring to become a skilled Data Analyst.
 
 ---
 
-## 🛠️ Technical Skills
+## 💻 Tech Stack & Skills
 
-| Category | Skills |
-|---|---|
-| Data Analysis | Microsoft Excel |
-| Database | SQL |
-| Visualization | Power BI |
-| Programming | Python (Learning) |
-| Version Control | Git & GitHub |
-| Data Presentation | Dashboards, Reports & KPIs |
+<div align="center">
+
+### Data Analytics & Visualization
+
+<img src="https://skillicons.dev/icons?i=excel,mysql,python" alt="Technical skills" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+
+### Development & Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Development tools" />
+
+</div>
+
+**Core Skills:**
+- Data Cleaning & Transformation
+- Exploratory Data Analysis
+- Data Visualization
+- Dashboard Development
+- Business Intelligence
+- KPI Analysis
+- Data Reporting
 
 ---
 
 ## 📂 Featured Projects
 
-### 1. Swiggy Sales Analytics & Business Intelligence Dashboard
+<div align="center">
 
-**Tools:** Microsoft Excel | Data Analytics | Dashboard Visualization
+### 📊 01. Swiggy Sales Analytics & Business Intelligence Dashboard
 
-An individual data analytics project focused on analyzing Swiggy sales performance, customer purchasing behaviour, restaurant performance, food preferences, and regional revenue.
+<a href="https://github.com/harsh-hd-dubey/Swiggy-Sales-Analytics-Business-Intelligence-Dashboard">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-FF6B00?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-**Key Highlights:**
-- Sales performance analysis.
-- Customer order analysis.
+</div>
+
+**Project Overview**
+
+An individual data analytics project focused on analyzing Swiggy's sales performance, customer purchasing behaviour, restaurant performance, food preferences, and regional revenue.
+
+**Key Features:**
+- Sales and revenue performance analysis.
+- Customer order behaviour analysis.
 - Restaurant performance evaluation.
 - Vegetarian vs. Non-Vegetarian analysis.
-- State-wise and city-wise sales analysis.
+- State-wise and city-wise sales insights.
 - Monthly and weekly sales trends.
-- KPI-based interactive dashboard.
-- Business insights and recommendations.
+- Interactive KPI-based dashboard.
 
-🔗 **GitHub Repository:**  
+**Technology:** Microsoft Excel | Data Analytics | Data Visualization
+
+**Repository:**  
 https://github.com/harsh-hd-dubey/Swiggy-Sales-Analytics-Business-Intelligence-Dashboard
 
 ---
 
-### 2. Bank of India Transaction Analytics & Business Intelligence Dashboard
+<div align="center">
 
-**Tools:** Microsoft Excel | Data Cleaning | Data Visualization
+### 🏦 02. Bank of India Transaction Analytics & Business Intelligence Dashboard
 
-A banking analytics project designed to analyze financial transactions, customer behaviour, and branch-wise performance.
+<a href="https://github.com/harsh-hd-dubey/Bank-of-India-Transaction-Analytics-Business-Intelligence">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-0072CE?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-**Key Highlights:**
+</div>
+
+**Project Overview**
+
+A banking analytics project designed to analyze financial transactions, customer behaviour, and branch-wise performance to generate meaningful business insights.
+
+**Key Features:**
 - Branch-wise transaction analysis.
-- Credit vs. Debit analysis.
+- Credit vs. Debit transaction analysis.
 - Transaction mode analysis.
 - Account type analysis.
 - Time-based transaction analysis.
-- KPI cards and interactive visualizations.
+- KPI cards and data visualization.
 - Banking performance insights.
 
-🔗 **GitHub Repository:**  
+**Technology:** Microsoft Excel | Data Cleaning | Data Visualization
+
+**Repository:**  
 https://github.com/harsh-hd-dubey/Bank-of-India-Transaction-Analytics-Business-Intelligence
 
 ---
 
-## 📚 Currently Learning
+## 📈 GitHub Analytics
 
-- Advanced SQL Queries
-- Power BI Dashboard Development
-- Excel for Data Analytics
-- Python for Data Analysis
-- Data Cleaning and Transformation
-- Business Intelligence
+<div align="center">
 
----
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=harsh-hd-dubey&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 
-## 📊 GitHub Statistics
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harsh-hd-dubey&layout=compact&theme=tokyonight&hide_border=true" />
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=harsh-hd-dubey&show_icons=true&theme=tokyonight)
+<br/>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=harsh-hd-dubey&layout=compact&theme=tokyonight)
+<img width="90%" src="https://streak-stats.demolab.com?user=harsh-hd-dubey&theme=tokyonight&hide_border=true" />
+
+</div>
 
 ---
 
-## 🤝 Connect With Me
+## 🎯 2026 Learning Goals
 
-- **GitHub:** [harsh-hd-dubey](https://github.com/harsh-hd-dubey)
-- **LinkedIn:** [Harsh Dubey](https://www.linkedin.com/in/harsh-dubey-982614232)
-- **Email:** [harshdubey9302@gmail.com](mailto:harshdubey9302@gmail.com)
+- [ ] Master Advanced SQL.
+- [ ] Improve Power BI dashboard development.
+- [ ] Learn Python for Data Analysis.
+- [ ] Develop advanced Excel skills.
+- [ ] Build real-world Business Intelligence projects.
+- [ ] Improve analytical thinking and problem-solving.
 
 ---
 
-## 💬 My Goal
+## 🤝 Let's Connect!
 
-"Turning Data into Insights, and Insights into Better Decisions."
+I'm always interested in connecting with professionals, developers, recruiters, and fellow data enthusiasts.
 
-Thank you for visiting my GitHub profile! Feel free to explore my repositories, check out my projects, and connect with me.
+<div align="center">
 
-⭐ If you find my projects interesting, don't forget to star the repositories!
+<a href="https://github.com/harsh-hd-dubey">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/in/harsh-dubey-982614232">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="mailto:harshdubey9302@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<br/><br/>
+
+📧 **Email:** harshdubey9302@gmail.com
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 My Philosophy
+
+# "Turning Data into Insights, and Insights into Better Decisions."
+
+**Thanks for visiting my profile!**
+
+⭐ Explore my repositories | Connect with me | Let's grow together!
+
+</div>
